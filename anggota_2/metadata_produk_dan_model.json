@@ -1,0 +1,192 @@
+{
+  "nama_model_terpilih": "GradientBoostingRegressor (Huber Loss, Tuned)",
+  "parameter_terpilih": {
+    "learning_rate": 0.04,
+    "loss": "huber",
+    "max_depth": 2,
+    "min_samples_leaf": 15,
+    "n_estimators": 150,
+    "subsample": 0.8
+  },
+  "fitur_input_mentah": [
+    "StockCode",
+    "hari",
+    "tanggal_bulan",
+    "harga_terakhir",
+    "lag_7",
+    "rata_rata_7"
+  ],
+  "hari_operasional": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Kamis",
+    "Jumat",
+    "Minggu"
+  ],
+  "catatan_hari_tutup": "Toko pada dataset Online Retail UK tidak beroperasi pada hari Sabtu.",
+  "hari_risiko_grosir": [
+    "Senin",
+    "Kamis",
+    "Jumat"
+  ],
+  "ringkasan_metrik_uji": {
+    "Baseline (Rata-rata)": {
+      "CV MAE": 83.3636,
+      "CV MAE Std": 8.904,
+      "CV RMSE": 191.8394,
+      "Train MAE": 87.0955,
+      "Test MAE": 120.2029,
+      "Test RMSE": 279.6311,
+      "Test MedAE": 69.3703,
+      "Test WAPE (%)": 89.3716,
+      "Test R2": -0.0195
+    },
+    "Random Forest (Default)": {
+      "CV MAE": 95.1833,
+      "CV MAE Std": 8.6598,
+      "CV RMSE": 216.8889,
+      "Train MAE": 34.5515,
+      "Test MAE": 120.7726,
+      "Test RMSE": 276.6515,
+      "Test MedAE": 57.9375,
+      "Test WAPE (%)": 89.7951,
+      "Test R2": 0.0022
+    },
+    "Gradient Boosting (Default)": {
+      "CV MAE": 95.5405,
+      "CV MAE Std": 5.8793,
+      "CV RMSE": 231.5754,
+      "Train MAE": 69.849,
+      "Test MAE": 113.2709,
+      "Test RMSE": 275.4355,
+      "Test MedAE": 53.0972,
+      "Test WAPE (%)": 84.2176,
+      "Test R2": 0.0109
+    },
+    "Random Forest (Tuned)": {
+      "CV MAE": 81.2427,
+      "CV MAE Std": 9.6602,
+      "CV RMSE": 191.1278,
+      "Train MAE": 81.4839,
+      "Test MAE": 111.1408,
+      "Test RMSE": 271.9306,
+      "Test MedAE": 55.5483,
+      "Test WAPE (%)": 82.6339,
+      "Test R2": 0.0359
+    },
+    "Gradient Boosting (Tuned - Huber)": {
+      "CV MAE": 76.1203,
+      "CV MAE Std": 8.123,
+      "CV RMSE": 192.6808,
+      "Train MAE": 73.3348,
+      "Test MAE": 106.2218,
+      "Test RMSE": 276.8765,
+      "Test MedAE": 43.4562,
+      "Test WAPE (%)": 78.9765,
+      "Test R2": 0.0005
+    }
+  },
+  "kepentingan_fitur_top10": {
+    "Rata-rata Penjualan 7 Hari Terakhir": 0.2102,
+    "Hari: Minggu": 0.2001,
+    "Produk: 85099B (Jumbo Bag Red Retrospot)": 0.1382,
+    "Penjualan 7 Hari Lalu (Lag-7)": 0.1238,
+    "Harga Satuan Terakhir": 0.1169,
+    "Tanggal dalam Bulan (1-31)": 0.07,
+    "Produk: 21977 (60 Pink Paisley Cake Cases)": 0.0576,
+    "Hari: Selasa": 0.0371,
+    "Hari: Kamis": 0.0173,
+    "Produk: 47566 (Party Bunting)": 0.0085
+  },
+  "produk": {
+    "21212": {
+      "StockCode": "21212",
+      "nama_produk": "PACK OF 72 RETROSPOT CAKE CASES",
+      "harga_default": 0.55,
+      "rata_rata_7_default": 43.7,
+      "lag_7_default": 5.0,
+      "rata_penjualan_historis": 87.1,
+      "safety_stock_buffer_p80": 45,
+      "mae_uji": 44.41,
+      "medae_uji": 29.3
+    },
+    "21977": {
+      "StockCode": "21977",
+      "nama_produk": "PACK OF 60 PINK PAISLEY CAKE CASES",
+      "harga_default": 0.55,
+      "rata_rata_7_default": 29.6,
+      "lag_7_default": 13.0,
+      "rata_penjualan_historis": 74.0,
+      "safety_stock_buffer_p80": 11,
+      "mae_uji": 42.51,
+      "medae_uji": 32.33
+    },
+    "22178": {
+      "StockCode": "22178",
+      "nama_produk": "VICTORIAN GLASS HANGING T-LIGHT",
+      "harga_default": 1.95,
+      "rata_rata_7_default": 138.9,
+      "lag_7_default": 158.0,
+      "rata_penjualan_historis": 73.0,
+      "safety_stock_buffer_p80": 56,
+      "mae_uji": 84.6,
+      "medae_uji": 46.15
+    },
+    "22197": {
+      "StockCode": "22197",
+      "nama_produk": "POPCORN HOLDER",
+      "harga_default": 0.8,
+      "rata_rata_7_default": 841.6,
+      "lag_7_default": 279.0,
+      "rata_penjualan_historis": 118.3,
+      "safety_stock_buffer_p80": 43,
+      "mae_uji": 334.65,
+      "medae_uji": 124.7
+    },
+    "47566": {
+      "StockCode": "47566",
+      "nama_produk": "PARTY BUNTING",
+      "harga_default": 4.95,
+      "rata_rata_7_default": 16.1,
+      "lag_7_default": 8.0,
+      "rata_penjualan_historis": 63.6,
+      "safety_stock_buffer_p80": 33,
+      "mae_uji": 37.79,
+      "medae_uji": 33.79
+    },
+    "84879": {
+      "StockCode": "84879",
+      "nama_produk": "ASSORTED COLOUR BIRD ORNAMENT",
+      "harga_default": 1.66,
+      "rata_rata_7_default": 185.4,
+      "lag_7_default": 88.0,
+      "rata_penjualan_historis": 101.0,
+      "safety_stock_buffer_p80": 54,
+      "mae_uji": 90.18,
+      "medae_uji": 39.64
+    },
+    "85099B": {
+      "StockCode": "85099B",
+      "nama_produk": "JUMBO BAG RED RETROSPOT",
+      "harga_default": 2.37,
+      "rata_rata_7_default": 144.3,
+      "lag_7_default": 129.0,
+      "rata_penjualan_historis": 131.3,
+      "safety_stock_buffer_p80": 103,
+      "mae_uji": 139.07,
+      "medae_uji": 66.52
+    },
+    "85123A": {
+      "StockCode": "85123A",
+      "nama_produk": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "harga_default": 3.2,
+      "rata_rata_7_default": 104.0,
+      "lag_7_default": 41.0,
+      "rata_penjualan_historis": 118.7,
+      "safety_stock_buffer_p80": 49,
+      "mae_uji": 76.57,
+      "medae_uji": 49.78
+    }
+  }
+}
